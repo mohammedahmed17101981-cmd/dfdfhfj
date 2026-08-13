@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Need For Speed - شركة الشحن السريع</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+    <header class="p-5 flex justify-between items-center border-b border-gray-800">
+        <div class="text-2xl font-black text-red-600 tracking-wider flex items-center gap-2">
+            ⚡ NEED FOR SPEED
+        </div>
+        <nav class="hidden md:flex gap-6 font-semibold">
+            <a href="#" class="hover:text-red-500 transition">الرئيسية</a>
+            <a href="#" class="hover:text-red-500 transition">خدماتنا</a>
+            <a href="#" class="hover:text-red-500 transition">حاسبة الأسعار</a>
+            <a href="#" class="hover:text-red-500 transition">تواصل معنا</a>
+        </nav>
+        <button class="bg-red-600 hover:bg-red-700 text-white px-5 py-2 rounded-lg font-bold transition">
+            طلب شحنة
+        </button>
+    </header>
+
+    <section class="text-center py-20 px-4 bg-gradient-to-b from-gray-900 to-gray-800">
+        <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight">
+            شحنتك توصل بسرعة <span class="text-red-600">البرق</span> 🚀
+        </h1>
+        <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10">
+            مع نيد فور سبيد، بنوفرلك أسرع وأأمن حلول الشحن والتوصيل لجميع المحافظات والدول.
+        </p>
+
+        <div class="max-w-xl mx-auto bg-gray-800 p-4 rounded-xl shadow-2xl border border-gray-700 flex flex-col md:flex-row gap-3">
+            <input type="text" placeholder="أدخل رقم التتبع الخاص بشحنتك..." class="w-full p-3 rounded-lg bg-gray-900 text-white border border-gray-700 focus:outline-none focus:border-red-600">
+            <button class="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-lg font-bold transition whitespace-nowrap">
+                تتبع الآن
+            </button>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 text-center hover:border-red-600 transition">
+            <div class="text-4xl mb-4">⏱️</div>
+            <h3 class="text-xl font-bold mb-2">سرعة فائقة</h3>
+            <p class="text-gray-400">توصيل في نفس اليوم أو خلال 24 ساعة كحد أقصى.</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 text-center hover:border-red-600 transition">
+            <div class="text-4xl mb-4">🛡️</div>
+            <h3 class="text-xl font-bold mb-2">أمان تام</h3>
+            <p class="text-gray-400">تأمين شامل على الشحنات وضمان وصولها بحالة ممتازة.</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 text-center hover:border-red-600 transition">
+            <div class="text-4xl mb-4">📍</div>
+            <h3 class="text-xl font-bold mb-2">تتبع حي</h3>
+            <p class="text-gray-400">خريطة تفاعلية لتتبع مندوب الشحن لحظة بلحظة.</p>
+        </div>
+    </section>
+
+    <footer class="bg-gray-950 text-center py-6 text-gray-500 text-sm border-t border-gray-800">
+        &copy; 2026 جميع الحقوق محفوظة لشركة Need For Speed للشحن.
+    </footer>
+
+</body>
+</html>
+
